@@ -1,0 +1,1 @@
+import{r as t}from"./request-DHAVIt26.js";function r(e){return t({url:"/api/v1/projects",method:"post",data:e})}function s(){return t({url:"/api/v1/console/projects",method:"get"})}export{r as c,s as g};
